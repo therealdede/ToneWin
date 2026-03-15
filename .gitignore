@@ -1,0 +1,10 @@
+.DS_Store
+.dotnet/
+dist/
+.vs/
+
+**/bin/
+**/obj/
+
+*.user
+*.suo
